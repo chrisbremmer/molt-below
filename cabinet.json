@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-molt-below-cb15e443",
+  "title": "Molt Below",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-molt-below-cb15e443-a.gbc",
+      "sha256": "cb15e4436b7502e8c2aa55d2e4df2036b48420046d7a741f2dd0c8b6e9650f83",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Turn-based dungeon crawler"
+  ],
+  "description": "Turn your tail into a barricade or swap ends to slip away. Hunt the masks before they reach your head.",
+  "controls": [
+    "D-pad moves one step. Lit hunters move next.",
+    "A sheds your body and strikes beside each scale. Move to regrow.",
+    "B swaps ends for free. Gems reset the five-step cooldown.",
+    "Start dives or retries. Select opens help.",
+    "A heals or B takes the other gift between temples."
+  ],
+  "instructions": "Take three gems per temple and reach the upper right gate. Shed beside the Eye three times to escape.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/molt-below",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
